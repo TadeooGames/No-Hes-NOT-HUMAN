@@ -55,7 +55,9 @@ Download from releases and Extract the .zip download file and open the .exe file
 
 -  Graphics: Integrated graphics (Intel UHD 620, AMD Vega 8, or similar) should be sufficient to run the game 
 
+##### Thank you for everything.
+
 <p align="center">
-Thank you for downloading. 👋
+Thank you for downloading. 👋<br>
   - Coming soon on Xbox and Play 5
 </p>
